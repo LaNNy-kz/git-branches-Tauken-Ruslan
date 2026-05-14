@@ -1,0 +1,2 @@
+# About Me 
+My name is Ruslan, I'm 17 years old, and I'm at that great age where I want to try everything life has to offer. I'm always looking for new hobbies and challenges, whether it's sports, learning new skills, or working on becoming a better version of myself. I don't like staying in one place for too long — I believe in growing every day and pushing my own limits. In the future, I'm excited to find something I'm truly passionate about and give it my all.
